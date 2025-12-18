@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1760860347 source:d:\minri2\learnc\t073\main.cpp
+	<iostream>
+	<math.h>
+	<time.h>
+	<string>
+
